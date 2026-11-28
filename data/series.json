@@ -1,11 +1,11 @@
 {
   "source": "The Movie Database (TMDB)",
-  "generated_at": "2026-11-28T01:12:19+00:00",
+  "generated_at": "2026-11-28T23:25:43+00:00",
   "date_range": {
     "from": "2024-01-01",
     "to": "2026-11-28"
   },
-  "count": 739,
+  "count": 740,
   "series": [
     {
       "id": 243427,
@@ -2129,7 +2129,7 @@
       ],
       "poster_path": "/nqinfbwUm2b8Vvls2oZdqyHXepF.jpg",
       "backdrop_path": "/kZovZdQM7KfqGBb7nQKVnaW35KZ.jpg",
-      "vote_average": 9.333,
+      "vote_average": 9.3,
       "vote_count": 6,
       "popularity": 1.8276,
       "tmdb_url": "https://www.themoviedb.org/tv/255598",
@@ -2417,7 +2417,7 @@
       ],
       "poster_path": "/2bS6TgPvRizGIer0RUFGeDzSVVK.jpg",
       "backdrop_path": "/ey184Ecnvr7StuCBVM4kFUBUaDR.jpg",
-      "vote_average": 6.571,
+      "vote_average": 6.6,
       "vote_count": 14,
       "popularity": 2.3307,
       "tmdb_url": "https://www.themoviedb.org/tv/225355",
@@ -12149,6 +12149,26 @@
       "youtube_search_url": "https://www.youtube.com/results?search_query=Way+To+You+Way+To+You+official+full+episodes"
     },
     {
+      "id": 344000,
+      "name": "Shock Me Girls",
+      "original_name": "รักช็อตใจ ยัยช็อตฟีล",
+      "overview": "This series was screened in theaters in standard theatrical format.",
+      "first_air_date": "2026-02-28",
+      "origin_country": [
+        "TH"
+      ],
+      "original_language": "th",
+      "genre_ids": [],
+      "poster_path": "/iDsqU0uHpHFdLXFYk6UxYdxpgCH.jpg",
+      "backdrop_path": null,
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "popularity": 0.0,
+      "tmdb_url": "https://www.themoviedb.org/tv/344000",
+      "watch_options_url": "https://www.themoviedb.org/tv/344000/watch?locale=AU",
+      "youtube_search_url": "https://www.youtube.com/results?search_query=Shock+Me+Girls+%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%8A%E0%B9%87%E0%B8%AD%E0%B8%95%E0%B9%83%E0%B8%88+%E0%B8%A2%E0%B8%B1%E0%B8%A2%E0%B8%8A%E0%B9%87%E0%B8%AD%E0%B8%95%E0%B8%9F%E0%B8%B5%E0%B8%A5+official+full+episodes"
+    },
+    {
       "id": 276582,
       "name": "Love Like a Bike",
       "original_name": "ปั่นไปให้ถึงรัก",
@@ -15093,8 +15113,8 @@
       ],
       "poster_path": "/v8cSW3jnik7T5i3wS6Rj1PqmeAb.jpg",
       "backdrop_path": "/obYKFv7HONlwNJPT6dt8CWx5Y7R.jpg",
-      "vote_average": 9.0,
-      "vote_count": 2,
+      "vote_average": 8.2,
+      "vote_count": 4,
       "popularity": 5.537,
       "tmdb_url": "https://www.themoviedb.org/tv/295263",
       "watch_options_url": "https://www.themoviedb.org/tv/295263/watch?locale=AU",
@@ -16368,8 +16388,8 @@
       ],
       "poster_path": "/5ARBcafMlo1UKBRxuKpJxLbkIEb.jpg",
       "backdrop_path": "/98L0xJ6UAj8E9TsE3Bb0FYIQk6F.jpg",
-      "vote_average": 0.0,
-      "vote_count": 0,
+      "vote_average": 10.0,
+      "vote_count": 1,
       "popularity": 5.0817,
       "tmdb_url": "https://www.themoviedb.org/tv/312580",
       "watch_options_url": "https://www.themoviedb.org/tv/312580/watch?locale=AU",
