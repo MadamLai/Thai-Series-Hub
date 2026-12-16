@@ -1,6 +1,6 @@
 {
   "source": "The Movie Database (TMDB)",
-  "generated_at": "2026-12-16T08:23:56+00:00",
+  "generated_at": "2026-12-16T23:49:02+00:00",
   "date_range": {
     "from": "2024-01-01",
     "to": "2026-12-16"
@@ -11474,28 +11474,6 @@
       "youtube_search_url": "https://www.youtube.com/results?search_query=Way+To+You+Way+To+You+official+full+episodes"
     },
     {
-      "id": 345451,
-      "name": "Shock Me Girls",
-      "original_name": "รักช็อตใจ ยัยช็อตฟีล",
-      "overview": "This story follows the misadventures of bold high school girls whose tangled crushes lead to confessions, mismatched expectations, and unexpected sparks.",
-      "first_air_date": "2026-02-28",
-      "origin_country": [
-        "TH"
-      ],
-      "original_language": "th",
-      "genre_ids": [
-        35
-      ],
-      "poster_path": "/wbi3bWPVHwlAuHjI5iMd5tgOC9k.jpg",
-      "backdrop_path": null,
-      "vote_average": 0.0,
-      "vote_count": 0,
-      "popularity": 0.5308,
-      "tmdb_url": "https://www.themoviedb.org/tv/345451",
-      "watch_options_url": "https://www.themoviedb.org/tv/345451/watch?locale=AU",
-      "youtube_search_url": "https://www.youtube.com/results?search_query=Shock+Me+Girls+%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%8A%E0%B9%87%E0%B8%AD%E0%B8%95%E0%B9%83%E0%B8%88+%E0%B8%A2%E0%B8%B1%E0%B8%A2%E0%B8%8A%E0%B9%87%E0%B8%AD%E0%B8%95%E0%B8%9F%E0%B8%B5%E0%B8%A5+official+full+episodes"
-    },
-    {
       "id": 276582,
       "name": "Love Like a Bike",
       "original_name": "ปั่นไปให้ถึงรัก",
@@ -12135,6 +12113,26 @@
       "tmdb_url": "https://www.themoviedb.org/tv/315172",
       "watch_options_url": "https://www.themoviedb.org/tv/315172/watch?locale=AU",
       "youtube_search_url": "https://www.youtube.com/results?search_query=The+Bangkok+Red+Opera+%E0%B8%AA%E0%B8%AD%E0%B8%94%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%AD%E0%B8%A2%E0%B8%A1%E0%B8%B2%E0%B8%A5%E0%B8%B2+official+full+episodes"
+    },
+    {
+      "id": 345973,
+      "name": "Music Story: Losing Control",
+      "original_name": "Music Story: Losing Control",
+      "overview": "A relationship that starts with loneliness, money and deception—how will it conclude? The outcome lies in the hands of Queen, Bam and Sea.",
+      "first_air_date": "2026-04-23",
+      "origin_country": [
+        "TH"
+      ],
+      "original_language": "th",
+      "genre_ids": [],
+      "poster_path": "/AvBpHpd6cryczZj8rf5XvWots3h.jpg",
+      "backdrop_path": null,
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "popularity": 0.0,
+      "tmdb_url": "https://www.themoviedb.org/tv/345973",
+      "watch_options_url": "https://www.themoviedb.org/tv/345973/watch?locale=AU",
+      "youtube_search_url": "https://www.youtube.com/results?search_query=Music+Story%3A+Losing+Control+Music+Story%3A+Losing+Control+official+full+episodes"
     },
     {
       "id": 308260,
@@ -14901,8 +14899,8 @@
       ],
       "poster_path": "/tE5gpl1mUEnyyGS0KpaOqs042Z9.jpg",
       "backdrop_path": "/hlspaGaavZx1iIwhWbrKU8gH2XU.jpg",
-      "vote_average": 9.8,
-      "vote_count": 9,
+      "vote_average": 9.818,
+      "vote_count": 11,
       "popularity": 31.358,
       "tmdb_url": "https://www.themoviedb.org/tv/317326",
       "watch_options_url": "https://www.themoviedb.org/tv/317326/watch?locale=AU",
@@ -14990,8 +14988,8 @@
       ],
       "poster_path": "/jVoOWQnatkL1Ecj4BKIsr0e5XNC.jpg",
       "backdrop_path": "/bcmZHAa7Swya8X7kfxljOpuajSl.jpg",
-      "vote_average": 8.0,
-      "vote_count": 1,
+      "vote_average": 7.5,
+      "vote_count": 2,
       "popularity": 5.2697,
       "tmdb_url": "https://www.themoviedb.org/tv/239384",
       "watch_options_url": "https://www.themoviedb.org/tv/239384/watch?locale=AU",
